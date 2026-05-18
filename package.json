@@ -48,16 +48,18 @@
     "test": "bun test"
   },
   "devDependencies": {
+    "@shikijs/twoslash": "4.0.2",
     "@tsconfig/bun": "*",
     "@tsconfig/node22": "*",
     "@tsconfig/strictest": "*",
     "@types/bun": "^1.2.17",
     "hast-util-to-text": "^4.0.2",
-    "shiki": "^3.7.0",
+    "shiki": "4.0.2",
+    "twoslash": "0.3.7",
     "typescript": "*"
   },
   "peerDependencies": {
-    "@shikijs/twoslash": "^3.7.0",
+    "@shikijs/twoslash": "^3.7.0 || ^4.0.0",
     "twoslash": "^0.3.1"
   }
 }
