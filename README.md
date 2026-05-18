@@ -356,7 +356,17 @@ const config = {
 
 ## Compatibility
 
-See the [`peerDependencies` section](package.json) for required versions of `@shikijs/twoslash` and `twoslash`.
+This package supports `@shikijs/twoslash` v3.7 and v4.
+
+The test suite currently runs against:
+
+- `@shikijs/twoslash` v4.0.2
+- `shiki` v4.0.2
+- `twoslash` v0.3.7
+
+The `@log:` tag positioning bug still reproduces with `@shikijs/twoslash` v4.0.2, so this package is still useful for projects that need stable tag placement.
+
+See the [`peerDependencies` section](package.json) for the supported version ranges.
 
 ## Contributing
 
