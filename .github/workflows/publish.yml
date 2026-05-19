@@ -15,10 +15,8 @@ jobs:
       - uses: jetify-com/devbox-install-action@22b0f5500b14df4ea357ce673fbd4ced940ed6a1 # v0.13.0
         with:
           enable-cache: "true"
-      # The registry-url must be set for authentication to work on the npm publish step
-      - uses: actions/setup-node@v4
+      # The registry-url must be set for npm trusted publishing.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           registry-url: https://registry.npmjs.org
       - run: devbox run publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
