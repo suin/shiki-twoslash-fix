@@ -14,7 +14,8 @@
       "publish": [
         "bun install --frozen-lockfile",
         "bun run build",
-        "npm publish --provenance --access public"
+        "bunx npm --version",
+        "bunx npm publish"
       ]
     }
   }
